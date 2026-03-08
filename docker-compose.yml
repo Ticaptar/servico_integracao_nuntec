@@ -1,0 +1,11 @@
+services:
+  servico_integracao_nuntec-web:
+    container_name: servico_integracao_nuntec-web
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    env_file:
+      - .env.production
+    ports:
+      - "3002:3000"

@@ -1,0 +1,10 @@
+{
+  "name": "servico_integracao_nuntec",
+  "private": true,
+  "version": "0.1.0",
+  "packageManager": "pnpm@10.0.0",
+  "scripts": {
+    "dev:web": "corepack pnpm --filter @servico_integracao_nuntec/web dev",
+    "build": "corepack pnpm -r build"
+  }
+}

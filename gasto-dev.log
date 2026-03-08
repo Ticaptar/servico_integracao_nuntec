@@ -1,0 +1,9 @@
+
+> @gastoflow/web@0.1.0 dev C:\Users\TI-CAPTAR\Documents\desenvolvimento\GastoFlow\apps\web
+> next dev "--port" "3002"
+
+  ▲ Next.js 15.0.0
+  - Local:        http://localhost:3002
+  - Environments: .env.local
+
+ ✓ Starting...
